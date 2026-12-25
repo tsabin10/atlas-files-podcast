@@ -415,7 +415,22 @@ def build_rss_xml(show: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
 def build_index_html(show: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
     base_url = show["base_url"].rstrip("/")
     feed_url = f"{base_url}/feed.xml"
+    spotify_url = show.get("spotify_url", "").strip()
     ordered = sorted(episodes, key=lambda e: e["ep_num"], reverse=True)
+
+    spotify_svg = (
+        '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">'
+        '<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.58 14.42a.62.62 0 0 1-.86.2c-2.35-1.44-5.31-1.76-8.8-.96a.62.62 0 1 1-.28-1.22c3.82-.87 7.1-.5 9.74 1.12a.62.62 0 0 1 .2.86zm1.22-2.72a.78.78 0 0 1-1.07.26c-2.69-1.65-6.8-2.13-9.98-1.17a.78.78 0 1 1-.45-1.5c3.64-1.1 8.17-.57 11.24 1.34a.78.78 0 0 1 .26 1.07zm.1-2.83C14.68 8.95 9.36 8.77 6.28 9.7a.93.93 0 1 1-.54-1.78c3.54-1.07 9.42-.86 13.14 1.34a.93.93 0 0 1-.98 1.61z"/>'
+        '</svg>'
+    )
+    spotify_btn = (
+        f'<a class="btn btn-spotify" href="{html.escape(spotify_url, quote=True)}" target="_blank" rel="noopener noreferrer">{spotify_svg}Listen on Spotify</a>\n          '
+        if spotify_url else ""
+    )
+    spotify_footer = (
+        f' &bull; <a style="color: var(--gold);" href="{html.escape(spotify_url, quote=True)}" target="_blank" rel="noopener noreferrer">Listen on Spotify</a>'
+        if spotify_url else ""
+    )
 
     cards = []
     for ep in ordered:
@@ -529,7 +544,8 @@ def build_index_html(show: dict[str, Any], episodes: list[dict[str, Any]]) -> st
     }}
     .btn-primary {{ background: var(--gold); color: var(--navy); }}
     .btn-secondary {{ background: transparent; color: var(--cream); }}
-    .btn-primary:hover {{ filter: brightness(1.07); }}
+    .btn-spotify {{ background: #1DB954; color: #0B1F29; border-color: #1DB954; }}
+    .btn-primary:hover, .btn-spotify:hover {{ filter: brightness(1.07); }}
     .btn-secondary:hover {{ background: rgba(216, 178, 104, 0.16); }}
     .rss-box {{
       margin-top: 14px;
@@ -618,7 +634,7 @@ def build_index_html(show: dict[str, Any], episodes: list[dict[str, Any]]) -> st
         <p class="tagline">{html.escape(show['subtitle'])}</p>
         <p class="pitch">{html.escape(show['description'])}</p>
         <div class="actions">
-          <button class="btn btn-primary" onclick="navigator.clipboard.writeText('{html.escape(feed_url)}').then(()=>this.textContent='Copied RSS URL!')">Copy RSS Feed URL</button>
+          {spotify_btn}<button class="btn btn-primary" onclick="navigator.clipboard.writeText('{html.escape(feed_url)}').then(()=>this.textContent='Copied RSS URL!')">Copy RSS Feed URL</button>
           <a class="btn btn-secondary" href="feed.xml">Open feed.xml</a>
         </div>
         <p class="rss-box">RSS Feed: <code>{html.escape(feed_url)}</code></p>
@@ -629,7 +645,7 @@ def build_index_html(show: dict[str, Any], episodes: list[dict[str, Any]]) -> st
     {"".join(cards)}
 
     <footer>
-      {html.escape(show['copyright'])} &bull; Hosted by {html.escape(show['author'])} &bull; Contact: {html.escape(show['owner_email'])}
+      {html.escape(show['copyright'])} &bull; Hosted by {html.escape(show['author'])} &bull; Contact: {html.escape(show['owner_email'])}{spotify_footer}
     </footer>
   </main>
 </body>

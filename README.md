@@ -2,6 +2,7 @@
 
 Automated Google Drive-to-GitHub-Pages RSS 2.0 publisher for **The Atlas Files** (overlooked chapters of world history where geography, economics, and human ingenuity collide).
 
+- **Spotify Show:** https://open.spotify.com/show/7sBhx4eH8xrYuSlA9ylKCi
 - **Live Podcast Site:** https://tsabin10.github.io/atlas-files-podcast/
 - **Live RSS Feed URL:** https://tsabin10.github.io/atlas-files-podcast/feed.xml
 - **Verification Email:** `tsabin10@gmail.com`
