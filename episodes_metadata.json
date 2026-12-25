@@ -1,0 +1,101 @@
+{
+  "show": {
+    "title": "The Atlas Files",
+    "subtitle": "Overlooked chapters of world history where geography, economics, and human ingenuity collide",
+    "description": "The Atlas Files uncovers overlooked chapters of world history where geography, economics, and human ingenuity collide. Hosted by Alex and Sam, each episode traces primary-source records, surprising incentives, and turning points that reshaped maps, laws, and empires.",
+    "author": "Alex & Sam · The Atlas Files",
+    "owner_name": "The Atlas Files",
+    "owner_email": "tsabin10@gmail.com",
+    "language": "en-us",
+    "copyright": "© 2026 The Atlas Files",
+    "explicit": false,
+    "itunes_type": "episodic",
+    "base_url": "https://tsabin10.github.io/atlas-files-podcast",
+    "drive_root_id": "1C6NZylujEOYt80ijeAPBl5pCretjcRJe",
+    "show_cover_src": "show_assets/cover-3000x3000.jpg",
+    "show_cover_out": "assets/cover-3000x3000.jpg",
+    "categories": [
+      ["History"],
+      ["Society & Culture", "Documentary"]
+    ]
+  },
+  "legacy_folders": {
+    "1ENS0WJUSZCSwGnfnzPPatDMhDS2S-R_R": 1,
+    "177EjV5ILHd4Jnhz2qhbjSNZMz4Ff4I_j": 2
+  },
+  "episodes": {
+    "1": {
+      "title": "Ep. 1 — Cuba's Medical Diplomacy",
+      "slug": "cuba-medical-diplomacy",
+      "pub_date": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "guid": "the-atlas-files:episode:1",
+      "summary": "How a small Caribbean island turned medical education and disaster-relief brigades into one of the most influential—and debated—tools of global soft power and hard-currency diplomacy.",
+      "highlights": [
+        "From Cold War missions in Algeria, Angola, and Peru (1970 earthquake) to post-Soviet 'Special Period' pivots.",
+        "Creation of the Henry Reeve International Medical Brigade (2005) and WHO's 2017 Dr. Lee Jong-wook Memorial Prize.",
+        "How bilateral health contracts centralized under CSMC became a major hard-currency engine—and sparked intense international debate over working conditions and labor rights."
+      ],
+      "sources": [
+        ["PAHO/WHO — Henry Reeve Brigade Award (2017)", "https://www.paho.org/en/news/26-5-2017-cubas-henry-reeve-international-medical-brigade-receives-prestigious-award"],
+        ["The BMJ — Cuba's Medical Diplomacy (2026)", "https://www.bmj.com/content/393/bmj.s732"],
+        ["PMC — Cuba's International Medical Cooperation", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5184795/"],
+        ["WHO WHA70/INF./1", "https://apps.who.int/gb/ebwha/pdf_files/WHA70/A70_INF1-en.pdf"]
+      ]
+    },
+    "2": {
+      "title": "Ep. 2 — The Fish War That Beat a Superpower (The Cod Wars)",
+      "slug": "the-cod-wars",
+      "pub_date": "Fri, 11 Dec 2026 06:00:00 +0000",
+      "guid": "the-atlas-files:episode:2",
+      "summary": "How Iceland—a North Atlantic island with no standing army—faced down the British Royal Navy three times between 1958 and 1976 over cod fishing rights, and rewrote international maritime law.",
+      "highlights": [
+        "Asymmetric stakes: marine products made up ~90% of Iceland's export revenue in the 1950s while Icelandic banks supplied nearly half of UK whitefish by 1972.",
+        "Ingenuity at sea: Icelandic Coast Guard vessels armed with custom trawl-wire cutters severing British trawler nets, escalating to 55 hull-ramming incidents in the Third Cod War.",
+        "NATO brinkmanship over the GIUK gap and Keflavík airbase—culminating in the global 200-nautical-mile Exclusive Economic Zone (EEZ)."
+      ],
+      "sources": [
+        ["U.S. Naval War College Review — The Cod Wars (2022)", "https://digital-commons.usnwc.edu/context/nwc-review/article/8274/viewcontent/7541_Thompson_WEB.pdf"],
+        ["Steinsson (2015) — Occurrence and Outcomes of the Cod Wars", "https://skemman.is/bitstream/1946/20916/1/Steinsson%20%282015%29%20-%20Occurence%20and%20Outcomes%20of%20the%20Cod%20Wars.pdf"],
+        ["Cod Wars — Wikipedia", "https://en.wikipedia.org/wiki/Cod_Wars"],
+        ["UK Hansard — Trawlermen Compensation (1999)", "https://api.parliament.uk/historic-hansard/commons/1999/mar/08/trawlermen-compensation"]
+      ]
+    },
+    "3": {
+      "title": "Ep. 3 — The Jungle Colony That Created Great Britain (The Darien Scheme)",
+      "slug": "the-darien-scheme",
+      "pub_date": "Fri, 18 Dec 2026 06:00:00 +0000",
+      "guid": "the-atlas-files:episode:3",
+      "summary": "How Scotland's disastrous 1698–1700 gamble to build a trading colony on the swampy Isthmus of Panama drained a massive share of its national wealth—and helped push it into the 1707 Acts of Union.",
+      "highlights": [
+        "William Paterson's vision of New Caledonia as 'the door of the seas, and the key of the universe' amid the 1690s 'Seven Ill Years' famine.",
+        "Manifest absurdities & tragedy: £400,000 sterling raised, cargo including heavy woolens, 1,500 Bibles, and 4,000 powdered wigs, plus disease killing up to 16 colonists a day.",
+        "English embargoes ordered by Scotland's own shared monarch, Spanish siege, the 1707 Acts of Union 'Equivalent', and the birth of the Royal Bank of Scotland (1727)."
+      ],
+      "sources": [
+        ["National Museums Scotland — The Darien Scheme", "https://www.nms.ac.uk/discover-catalogue/the-darien-scheme"],
+        ["UK Parliament Living Heritage — Act of Union 1707", "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/key-dates/"],
+        ["Darien scheme — Wikipedia", "https://en.wikipedia.org/wiki/Darien_scheme"],
+        ["Barbour (1907) — William Paterson and the Darien Company", "https://electricscotland.com/history/darien/chapter04.htm"]
+      ]
+    },
+    "4": {
+      "title": "Ep. 4 — The Women's War (Nigeria, 1929)",
+      "slug": "the-womens-war",
+      "pub_date": "Fri, 25 Dec 2026 06:30:00 +0000",
+      "guid": "the-atlas-files:episode:4",
+      "summary": "Decades before independence swept West Africa, over 25,000 women across six ethnic groups shut down 6,000 square miles of British colonial rule in southeastern Nigeria—breaking the Warrant Chief system.",
+      "highlights": [
+        "Oloko, Nov 18, 1929: widow Nwanyeruwa pressing red palm oil refuses census agent Mark Emeruwa ('Was your widowed mother counted?'), sparking mobilization by the Oloko Trio (Ikonnia, Nwannedia, Nwugo).",
+        "How market networks (mikiri) and 'sitting on a man' with fresh palm fronds (ọmụ nkwụ) forced reforms after a 50%+ palm oil price crash.",
+        "Opobo (Ikot Abasi), Dec 16, 1929: six community representatives demand six typewritten copies before troops fire 62 shots killing 32—plus the bitter 1933 irony that abolished Warrant Chiefs while outlawing 'sitting on a man'."
+      ],
+      "sources": [
+        ["Women's War — Wikipedia", "https://en.wikipedia.org/wiki/Women%27s_War"],
+        ["HerStory Africa — Nwanyeruwa", "https://herstoryafrica.com.ng/women/nwanyeruwa"],
+        ["OpenSourceGuinea — Misty Bastian, 'Vultures of the Marketplace'", "http://www.opensourceguinea.org/2014/10/misty-bastian-vultures-of-marketplace.html"],
+        ["Dig! A History Podcast — The Women's War of 1929", "https://digpodcast.org/2023/03/05/strongthe-womens-war-of-1929/"],
+        ["WASSCE History Textbook — Women and Authority in West Africa", "https://wasscehistorytextbook.com/11-women-and-authority-in-west-african-history/"]
+      ]
+    }
+  }
+}
